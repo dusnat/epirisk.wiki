@@ -1,0 +1,5 @@
+Epirisk uses neo4j - a graph based database. Every user registered on epirisk is a node in the graph, and an edge exists between two nodes if the corresponding users have met. The time duration and the timestamp of the meeting are stored as properties of the edge. I chose neo4j because it's literally meant for this kind of stuff, and this is one of it's simplest applications - so expect good optimization on the query performance. This will make the API perform better.
+
+The service exposes a basic API to build on. You can check out the specifications of the API here.
+
+Using this API clients can interact with the graph-based datastore, to get data such as the number of primary contacts that have tested positive. Since all apps (ideally) would be using this API, the data you'll get will be a culmination of the data gathered by all the apps. Thus, your app will be working _with_ all the other apps.
